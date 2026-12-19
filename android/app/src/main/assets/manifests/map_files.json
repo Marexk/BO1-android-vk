@@ -1,0 +1,2151 @@
+{
+  "version": 1,
+  "common": [
+    {
+      "path": "game/localization.txt",
+      "size": 2470
+    },
+    {
+      "path": "game/main/iw_00.iwd",
+      "size": 10920259
+    },
+    {
+      "path": "game/main/iw_24.iwd",
+      "size": 599818
+    },
+    {
+      "path": "game/main/iw_25.iwd",
+      "size": 21479932
+    },
+    {
+      "path": "game/main/iw_26.iwd",
+      "size": 12928118
+    },
+    {
+      "path": "game/main/iw_27.iwd",
+      "size": 1576680
+    },
+    {
+      "path": "game/main/iw_28.iwd",
+      "size": 31343974
+    },
+    {
+      "path": "game/main/iw_31.iwd",
+      "size": 2035670
+    },
+    {
+      "path": "game/main/iw_35.iwd",
+      "size": 42353054
+    },
+    {
+      "path": "game/main/iw_frontend.iwd",
+      "size": 1337
+    },
+    {
+      "path": "game/main/localized_English_iw06.iwd",
+      "size": 98976220
+    },
+    {
+      "path": "game/main/localized_English_iw08.iwd",
+      "size": 154520326
+    },
+    {
+      "path": "game/main/localized_English_iw10.iwd",
+      "size": 168071838
+    },
+    {
+      "path": "game/main/playlists_sp.info",
+      "size": 1142
+    },
+    {
+      "path": "game/zone/Common/code_post_gfx_mp.ff",
+      "size": 3840169
+    },
+    {
+      "path": "game/zone/Common/code_pre_gfx_mp.ff",
+      "size": 150120
+    },
+    {
+      "path": "game/zone/Common/patch_mp.ff",
+      "size": 10949515
+    },
+    {
+      "path": "game/zone/english/en_common_zombie.ff",
+      "size": 122944
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-footer.webp",
+      "size": 8622
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-ascension.webp",
+      "size": 1962
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-cotd.webp",
+      "size": 2114
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-five.webp",
+      "size": 872
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-horde-off.webp",
+      "size": 1942
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-horde-on.webp",
+      "size": 1912
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-kino.webp",
+      "size": 1940
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-moon.webp",
+      "size": 1136
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-nacht.webp",
+      "size": 2610
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-riese.webp",
+      "size": 1458
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-shangrila.webp",
+      "size": 1838
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-shinonuma.webp",
+      "size": 1806
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-hl-verruckt.webp",
+      "size": 1572
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-ascension.webp",
+      "size": 35136
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-cotd.webp",
+      "size": 41910
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-five.webp",
+      "size": 25756
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-kino.webp",
+      "size": 30828
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-moon.webp",
+      "size": 33006
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-nacht.webp",
+      "size": 27162
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-riese.webp",
+      "size": 35638
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-shangrila.webp",
+      "size": 53572
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-shinonuma.webp",
+      "size": 38968
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-panel-verruckt.webp",
+      "size": 36170
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-ascension.webp",
+      "size": 2004
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-cotd.webp",
+      "size": 2172
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-five.webp",
+      "size": 852
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-horde-off.webp",
+      "size": 1986
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-horde-on.webp",
+      "size": 1916
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-kino.webp",
+      "size": 1900
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-moon.webp",
+      "size": 1146
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-nacht.webp",
+      "size": 2628
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-riese.webp",
+      "size": 1482
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-shangrila.webp",
+      "size": 1856
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-shinonuma.webp",
+      "size": 1844
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-row-verruckt.webp",
+      "size": 1584
+    },
+    {
+      "path": "vel.gg/bsz/art/mapselect-supported.webp",
+      "size": 81896
+    },
+    {
+      "path": "vel.gg/bsz/art/menu-font.webp",
+      "size": 57724
+    },
+    {
+      "path": "vel.gg/bsz/art/menu-keyart.webp",
+      "size": 97652
+    },
+    {
+      "path": "vel.gg/bsz/art/og-mapselect.png",
+      "size": 730183
+    }
+  ],
+  "maps": {
+    "zombie_theater": [
+      {
+        "path": "game/web/video/zombie_theater_load.webm",
+        "size": 3032466
+      },
+      {
+        "path": "game/zone/Common/zombie_theater.ff",
+        "size": 111197388
+      },
+      {
+        "path": "game/zone/Common/zombie_theater_patch.ff",
+        "size": 799795
+      },
+      {
+        "path": "game/zone/english/en_zombie_theater.ff",
+        "size": 778176
+      },
+      {
+        "path": "maps/kino/main/iw_01.iwd",
+        "size": 20965168
+      },
+      {
+        "path": "maps/kino/main/iw_02.iwd",
+        "size": 3831282
+      },
+      {
+        "path": "maps/kino/main/iw_03.iwd",
+        "size": 2691202
+      },
+      {
+        "path": "maps/kino/main/iw_04.iwd",
+        "size": 52226390
+      },
+      {
+        "path": "maps/kino/main/iw_05.iwd",
+        "size": 18078156
+      },
+      {
+        "path": "maps/kino/main/iw_06.iwd",
+        "size": 18419690
+      },
+      {
+        "path": "maps/kino/main/iw_07.iwd",
+        "size": 10215687
+      },
+      {
+        "path": "maps/kino/main/iw_08.iwd",
+        "size": 4603476
+      },
+      {
+        "path": "maps/kino/main/iw_09.iwd",
+        "size": 10779392
+      },
+      {
+        "path": "maps/kino/main/iw_10.iwd",
+        "size": 7942832
+      },
+      {
+        "path": "maps/kino/main/iw_11.iwd",
+        "size": 17001772
+      },
+      {
+        "path": "maps/kino/main/iw_12.iwd",
+        "size": 13974476
+      },
+      {
+        "path": "maps/kino/main/iw_13.iwd",
+        "size": 5828576
+      },
+      {
+        "path": "maps/kino/main/iw_14.iwd",
+        "size": 11805924
+      },
+      {
+        "path": "maps/kino/main/iw_15.iwd",
+        "size": 894640
+      },
+      {
+        "path": "maps/kino/main/iw_16.iwd",
+        "size": 3907498
+      },
+      {
+        "path": "maps/kino/main/iw_17.iwd",
+        "size": 6414726
+      },
+      {
+        "path": "maps/kino/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/kino/main/iw_22.iwd",
+        "size": 29211156
+      },
+      {
+        "path": "maps/kino/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/kino/main/iw_36.iwd",
+        "size": 440370
+      },
+      {
+        "path": "maps/kino/main/iw_38.iwd",
+        "size": 22090
+      },
+      {
+        "path": "maps/kino/main/localized_English_iw00.iwd",
+        "size": 2316892
+      },
+      {
+        "path": "maps/kino/main/localized_English_iw01.iwd",
+        "size": 11711070
+      },
+      {
+        "path": "maps/kino/main/localized_English_iw04.iwd",
+        "size": 11529138
+      },
+      {
+        "path": "maps/kino/main/localized_English_iw05.iwd",
+        "size": 90568368
+      },
+      {
+        "path": "maps/kino/web/shaders/shaders-wgsl.pack",
+        "size": 50568987
+      },
+      {
+        "path": "maps/kino/web/shaders/shaders.pack",
+        "size": 21509807
+      },
+      {
+        "path": "maps/kino/web/sound/sounds.pack",
+        "size": 70155482
+      },
+      {
+        "path": "maps/kino/zone/Common/code_post_gfx.ff",
+        "size": 2248000
+      },
+      {
+        "path": "maps/kino/zone/Common/common_zombie.ff",
+        "size": 51325344
+      },
+      {
+        "path": "maps/kino/zone/Common/common_zombie_patch.ff",
+        "size": 784000
+      },
+      {
+        "path": "maps/kino/zone/Common/patch.ff",
+        "size": 1530048
+      },
+      {
+        "path": "maps/kino/zone/english/en_code_post_gfx.ff",
+        "size": 137472
+      },
+      {
+        "path": "maps/kino/zone/english/en_code_post_gfx_mp.ff",
+        "size": 156224
+      },
+      {
+        "path": "maps/kino/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 2016
+      },
+      {
+        "path": "maps/kino/zone/english/en_patch.ff",
+        "size": 8704
+      },
+      {
+        "path": "maps/kino/zone/english/en_patch_mp.ff",
+        "size": 7776
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_theater.webp",
+        "size": 211258
+      }
+    ],
+    "zombie_pentagon": [
+      {
+        "path": "game/web/video/zombie_pentagon_load.webm",
+        "size": 5358493
+      },
+      {
+        "path": "game/zone/Common/zombie_pentagon.ff",
+        "size": 108009053
+      },
+      {
+        "path": "game/zone/Common/zombie_pentagon_patch.ff",
+        "size": 799687
+      },
+      {
+        "path": "game/zone/english/en_zombie_pentagon.ff",
+        "size": 985024
+      },
+      {
+        "path": "maps/five/main/iw_01.iwd",
+        "size": 22132010
+      },
+      {
+        "path": "maps/five/main/iw_02.iwd",
+        "size": 3721168
+      },
+      {
+        "path": "maps/five/main/iw_03.iwd",
+        "size": 4795564
+      },
+      {
+        "path": "maps/five/main/iw_04.iwd",
+        "size": 48994556
+      },
+      {
+        "path": "maps/five/main/iw_05.iwd",
+        "size": 26503816
+      },
+      {
+        "path": "maps/five/main/iw_06.iwd",
+        "size": 18859501
+      },
+      {
+        "path": "maps/five/main/iw_07.iwd",
+        "size": 5984329
+      },
+      {
+        "path": "maps/five/main/iw_08.iwd",
+        "size": 5456522
+      },
+      {
+        "path": "maps/five/main/iw_09.iwd",
+        "size": 9923876
+      },
+      {
+        "path": "maps/five/main/iw_10.iwd",
+        "size": 15362592
+      },
+      {
+        "path": "maps/five/main/iw_11.iwd",
+        "size": 14678258
+      },
+      {
+        "path": "maps/five/main/iw_12.iwd",
+        "size": 17155294
+      },
+      {
+        "path": "maps/five/main/iw_13.iwd",
+        "size": 7605636
+      },
+      {
+        "path": "maps/five/main/iw_14.iwd",
+        "size": 10883500
+      },
+      {
+        "path": "maps/five/main/iw_15.iwd",
+        "size": 2644932
+      },
+      {
+        "path": "maps/five/main/iw_16.iwd",
+        "size": 687868
+      },
+      {
+        "path": "maps/five/main/iw_17.iwd",
+        "size": 6044088
+      },
+      {
+        "path": "maps/five/main/iw_19.iwd",
+        "size": 23796958
+      },
+      {
+        "path": "maps/five/main/iw_22.iwd",
+        "size": 17998464
+      },
+      {
+        "path": "maps/five/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/five/main/iw_36.iwd",
+        "size": 440370
+      },
+      {
+        "path": "maps/five/main/iw_38.iwd",
+        "size": 22090
+      },
+      {
+        "path": "maps/five/main/localized_English_iw00.iwd",
+        "size": 2206462
+      },
+      {
+        "path": "maps/five/main/localized_English_iw01.iwd",
+        "size": 11711070
+      },
+      {
+        "path": "maps/five/main/localized_English_iw04.iwd",
+        "size": 89569884
+      },
+      {
+        "path": "maps/five/main/localized_English_iw05.iwd",
+        "size": 2488178
+      },
+      {
+        "path": "maps/five/web/shaders/shaders-wgsl.pack",
+        "size": 39834256
+      },
+      {
+        "path": "maps/five/web/shaders/shaders.pack",
+        "size": 16965561
+      },
+      {
+        "path": "maps/five/web/sound/sounds.pack",
+        "size": 66100760
+      },
+      {
+        "path": "maps/five/zone/Common/code_post_gfx.ff",
+        "size": 2248000
+      },
+      {
+        "path": "maps/five/zone/Common/common_zombie.ff",
+        "size": 51325344
+      },
+      {
+        "path": "maps/five/zone/Common/common_zombie_patch.ff",
+        "size": 784000
+      },
+      {
+        "path": "maps/five/zone/Common/patch.ff",
+        "size": 1530048
+      },
+      {
+        "path": "maps/five/zone/english/en_code_post_gfx.ff",
+        "size": 137472
+      },
+      {
+        "path": "maps/five/zone/english/en_code_post_gfx_mp.ff",
+        "size": 156224
+      },
+      {
+        "path": "maps/five/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 2016
+      },
+      {
+        "path": "maps/five/zone/english/en_patch.ff",
+        "size": 8704
+      },
+      {
+        "path": "maps/five/zone/english/en_patch_mp.ff",
+        "size": 7776
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_pentagon.webp",
+        "size": 49122
+      }
+    ],
+    "zombie_cod5_factory": [
+      {
+        "path": "game/web/video/zombie_cod5_factory_load.webm",
+        "size": 2864143
+      },
+      {
+        "path": "game/zone/Common/zombie_cod5_factory.ff",
+        "size": 104766177
+      },
+      {
+        "path": "game/zone/Common/zombie_cod5_factory_patch.ff",
+        "size": 1053986
+      },
+      {
+        "path": "game/zone/english/en_zombie_cod5_factory.ff",
+        "size": 4908960
+      },
+      {
+        "path": "maps/riese/main/iw_01.iwd",
+        "size": 19516366
+      },
+      {
+        "path": "maps/riese/main/iw_02.iwd",
+        "size": 3699736
+      },
+      {
+        "path": "maps/riese/main/iw_03.iwd",
+        "size": 2691202
+      },
+      {
+        "path": "maps/riese/main/iw_04.iwd",
+        "size": 43465816
+      },
+      {
+        "path": "maps/riese/main/iw_05.iwd",
+        "size": 10066858
+      },
+      {
+        "path": "maps/riese/main/iw_06.iwd",
+        "size": 15354177
+      },
+      {
+        "path": "maps/riese/main/iw_07.iwd",
+        "size": 8944559
+      },
+      {
+        "path": "maps/riese/main/iw_08.iwd",
+        "size": 1838054
+      },
+      {
+        "path": "maps/riese/main/iw_09.iwd",
+        "size": 6558268
+      },
+      {
+        "path": "maps/riese/main/iw_10.iwd",
+        "size": 2578218
+      },
+      {
+        "path": "maps/riese/main/iw_11.iwd",
+        "size": 13173858
+      },
+      {
+        "path": "maps/riese/main/iw_12.iwd",
+        "size": 11911924
+      },
+      {
+        "path": "maps/riese/main/iw_13.iwd",
+        "size": 2215536
+      },
+      {
+        "path": "maps/riese/main/iw_14.iwd",
+        "size": 10510462
+      },
+      {
+        "path": "maps/riese/main/iw_15.iwd",
+        "size": 403216
+      },
+      {
+        "path": "maps/riese/main/iw_16.iwd",
+        "size": 1262842
+      },
+      {
+        "path": "maps/riese/main/iw_17.iwd",
+        "size": 7697456
+      },
+      {
+        "path": "maps/riese/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/riese/main/iw_22.iwd",
+        "size": 16895258
+      },
+      {
+        "path": "maps/riese/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/riese/main/iw_36.iwd",
+        "size": 440370
+      },
+      {
+        "path": "maps/riese/main/iw_38.iwd",
+        "size": 17960492
+      },
+      {
+        "path": "maps/riese/main/iw_39.iwd",
+        "size": 329194
+      },
+      {
+        "path": "maps/riese/main/iw_40.iwd",
+        "size": 79288142
+      },
+      {
+        "path": "maps/riese/main/iw_41.iwd",
+        "size": 2815338
+      },
+      {
+        "path": "maps/riese/main/localized_English_iw00.iwd",
+        "size": 2228256
+      },
+      {
+        "path": "maps/riese/main/localized_English_iw01.iwd",
+        "size": 12190918
+      },
+      {
+        "path": "maps/riese/main/localized_English_iw04.iwd",
+        "size": 9479912
+      },
+      {
+        "path": "maps/riese/main/localized_English_iw05.iwd",
+        "size": 13994998
+      },
+      {
+        "path": "maps/riese/main/localized_English_iw12.iwd",
+        "size": 306914
+      },
+      {
+        "path": "maps/riese/main/localized_English_iw13.iwd",
+        "size": 73871220
+      },
+      {
+        "path": "maps/riese/main/localized_English_iw14.iwd",
+        "size": 1735476
+      },
+      {
+        "path": "maps/riese/web/shaders/shaders-wgsl.pack",
+        "size": 44114473
+      },
+      {
+        "path": "maps/riese/web/shaders/shaders.pack",
+        "size": 18783989
+      },
+      {
+        "path": "maps/riese/web/sound/sounds.pack",
+        "size": 93504224
+      },
+      {
+        "path": "maps/riese/zone/Common/code_post_gfx.ff",
+        "size": 2248000
+      },
+      {
+        "path": "maps/riese/zone/Common/common_zombie.ff",
+        "size": 51325344
+      },
+      {
+        "path": "maps/riese/zone/Common/common_zombie_patch.ff",
+        "size": 784000
+      },
+      {
+        "path": "maps/riese/zone/Common/patch.ff",
+        "size": 1530048
+      },
+      {
+        "path": "maps/riese/zone/english/en_code_post_gfx.ff",
+        "size": 137472
+      },
+      {
+        "path": "maps/riese/zone/english/en_code_post_gfx_mp.ff",
+        "size": 156224
+      },
+      {
+        "path": "maps/riese/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 2016
+      },
+      {
+        "path": "maps/riese/zone/english/en_patch.ff",
+        "size": 8704
+      },
+      {
+        "path": "maps/riese/zone/english/en_patch_mp.ff",
+        "size": 7776
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_cod5_factory.webp",
+        "size": 141468
+      }
+    ],
+    "zombie_cod5_prototype": [
+      {
+        "path": "game/web/video/zombie_cod5_prototype_load.webm",
+        "size": 2858884
+      },
+      {
+        "path": "game/zone/Common/zombie_cod5_prototype.ff",
+        "size": 64460794
+      },
+      {
+        "path": "game/zone/Common/zombie_cod5_prototype_patch.ff",
+        "size": 1053581
+      },
+      {
+        "path": "game/zone/english/en_zombie_cod5_prototype.ff",
+        "size": 912234
+      },
+      {
+        "path": "maps/nacht/main/iw_01.iwd",
+        "size": 19165488
+      },
+      {
+        "path": "maps/nacht/main/iw_02.iwd",
+        "size": 3699736
+      },
+      {
+        "path": "maps/nacht/main/iw_03.iwd",
+        "size": 2691202
+      },
+      {
+        "path": "maps/nacht/main/iw_04.iwd",
+        "size": 41709688
+      },
+      {
+        "path": "maps/nacht/main/iw_05.iwd",
+        "size": 9633380
+      },
+      {
+        "path": "maps/nacht/main/iw_06.iwd",
+        "size": 15081467
+      },
+      {
+        "path": "maps/nacht/main/iw_07.iwd",
+        "size": 8177461
+      },
+      {
+        "path": "maps/nacht/main/iw_08.iwd",
+        "size": 1134378
+      },
+      {
+        "path": "maps/nacht/main/iw_09.iwd",
+        "size": 5342460
+      },
+      {
+        "path": "maps/nacht/main/iw_10.iwd",
+        "size": 2182566
+      },
+      {
+        "path": "maps/nacht/main/iw_11.iwd",
+        "size": 12724198
+      },
+      {
+        "path": "maps/nacht/main/iw_12.iwd",
+        "size": 11374248
+      },
+      {
+        "path": "maps/nacht/main/iw_13.iwd",
+        "size": 2033834
+      },
+      {
+        "path": "maps/nacht/main/iw_14.iwd",
+        "size": 9808676
+      },
+      {
+        "path": "maps/nacht/main/iw_15.iwd",
+        "size": 403216
+      },
+      {
+        "path": "maps/nacht/main/iw_16.iwd",
+        "size": 1262842
+      },
+      {
+        "path": "maps/nacht/main/iw_17.iwd",
+        "size": 7697456
+      },
+      {
+        "path": "maps/nacht/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/nacht/main/iw_22.iwd",
+        "size": 9919594
+      },
+      {
+        "path": "maps/nacht/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/nacht/main/iw_36.iwd",
+        "size": 440370
+      },
+      {
+        "path": "maps/nacht/main/iw_38.iwd",
+        "size": 27129010
+      },
+      {
+        "path": "maps/nacht/main/iw_40.iwd",
+        "size": 70363498
+      },
+      {
+        "path": "maps/nacht/main/iw_41.iwd",
+        "size": 14134970
+      },
+      {
+        "path": "maps/nacht/main/localized_English_iw00.iwd",
+        "size": 3188688
+      },
+      {
+        "path": "maps/nacht/main/localized_English_iw01.iwd",
+        "size": 12190918
+      },
+      {
+        "path": "maps/nacht/main/localized_English_iw04.iwd",
+        "size": 9479912
+      },
+      {
+        "path": "maps/nacht/main/localized_English_iw05.iwd",
+        "size": 13994998
+      },
+      {
+        "path": "maps/nacht/main/localized_English_iw12.iwd",
+        "size": 131750
+      },
+      {
+        "path": "maps/nacht/main/localized_English_iw13.iwd",
+        "size": 32467288
+      },
+      {
+        "path": "maps/nacht/main/localized_English_iw14.iwd",
+        "size": 27393486
+      },
+      {
+        "path": "maps/nacht/web/shaders/shaders-wgsl.pack",
+        "size": 26020173
+      },
+      {
+        "path": "maps/nacht/web/shaders/shaders.pack",
+        "size": 11179425
+      },
+      {
+        "path": "maps/nacht/web/sound/sounds.pack",
+        "size": 76957040
+      },
+      {
+        "path": "maps/nacht/zone/Common/code_post_gfx.ff",
+        "size": 6222445
+      },
+      {
+        "path": "maps/nacht/zone/Common/common_zombie.ff",
+        "size": 79661361
+      },
+      {
+        "path": "maps/nacht/zone/Common/common_zombie_patch.ff",
+        "size": 1119357
+      },
+      {
+        "path": "maps/nacht/zone/Common/patch.ff",
+        "size": 4204010
+      },
+      {
+        "path": "maps/nacht/zone/english/en_code_post_gfx.ff",
+        "size": 433667
+      },
+      {
+        "path": "maps/nacht/zone/english/en_code_post_gfx_mp.ff",
+        "size": 523382
+      },
+      {
+        "path": "maps/nacht/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 5499
+      },
+      {
+        "path": "maps/nacht/zone/english/en_patch.ff",
+        "size": 25572
+      },
+      {
+        "path": "maps/nacht/zone/english/en_patch_mp.ff",
+        "size": 22747
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_cod5_prototype.webp",
+        "size": 139554
+      }
+    ],
+    "zombie_cod5_asylum": [
+      {
+        "path": "game/web/video/zombie_cod5_asylum_load.webm",
+        "size": 3078949
+      },
+      {
+        "path": "game/zone/Common/zombie_cod5_asylum.ff",
+        "size": 80690391
+      },
+      {
+        "path": "game/zone/Common/zombie_cod5_asylum_patch.ff",
+        "size": 1059214
+      },
+      {
+        "path": "game/zone/english/en_zombie_cod5_asylum.ff",
+        "size": 2211692
+      },
+      {
+        "path": "maps/verruckt/main/iw_01.iwd",
+        "size": 19210288
+      },
+      {
+        "path": "maps/verruckt/main/iw_02.iwd",
+        "size": 3699736
+      },
+      {
+        "path": "maps/verruckt/main/iw_03.iwd",
+        "size": 1466522
+      },
+      {
+        "path": "maps/verruckt/main/iw_04.iwd",
+        "size": 43532485
+      },
+      {
+        "path": "maps/verruckt/main/iw_05.iwd",
+        "size": 9764658
+      },
+      {
+        "path": "maps/verruckt/main/iw_06.iwd",
+        "size": 15299915
+      },
+      {
+        "path": "maps/verruckt/main/iw_07.iwd",
+        "size": 9292995
+      },
+      {
+        "path": "maps/verruckt/main/iw_08.iwd",
+        "size": 1581394
+      },
+      {
+        "path": "maps/verruckt/main/iw_09.iwd",
+        "size": 5814414
+      },
+      {
+        "path": "maps/verruckt/main/iw_10.iwd",
+        "size": 2182566
+      },
+      {
+        "path": "maps/verruckt/main/iw_11.iwd",
+        "size": 13392436
+      },
+      {
+        "path": "maps/verruckt/main/iw_12.iwd",
+        "size": 12446152
+      },
+      {
+        "path": "maps/verruckt/main/iw_13.iwd",
+        "size": 2231188
+      },
+      {
+        "path": "maps/verruckt/main/iw_14.iwd",
+        "size": 10618694
+      },
+      {
+        "path": "maps/verruckt/main/iw_15.iwd",
+        "size": 403216
+      },
+      {
+        "path": "maps/verruckt/main/iw_16.iwd",
+        "size": 1262842
+      },
+      {
+        "path": "maps/verruckt/main/iw_17.iwd",
+        "size": 7697456
+      },
+      {
+        "path": "maps/verruckt/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/verruckt/main/iw_22.iwd",
+        "size": 9919594
+      },
+      {
+        "path": "maps/verruckt/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/verruckt/main/iw_36.iwd",
+        "size": 440370
+      },
+      {
+        "path": "maps/verruckt/main/iw_38.iwd",
+        "size": 27766248
+      },
+      {
+        "path": "maps/verruckt/main/iw_39.iwd",
+        "size": 612686
+      },
+      {
+        "path": "maps/verruckt/main/iw_40.iwd",
+        "size": 75832586
+      },
+      {
+        "path": "maps/verruckt/main/iw_41.iwd",
+        "size": 14436796
+      },
+      {
+        "path": "maps/verruckt/main/localized_English_iw00.iwd",
+        "size": 3188688
+      },
+      {
+        "path": "maps/verruckt/main/localized_English_iw01.iwd",
+        "size": 12190918
+      },
+      {
+        "path": "maps/verruckt/main/localized_English_iw04.iwd",
+        "size": 9479912
+      },
+      {
+        "path": "maps/verruckt/main/localized_English_iw05.iwd",
+        "size": 15713286
+      },
+      {
+        "path": "maps/verruckt/main/localized_English_iw12.iwd",
+        "size": 131728
+      },
+      {
+        "path": "maps/verruckt/main/localized_English_iw13.iwd",
+        "size": 59557274
+      },
+      {
+        "path": "maps/verruckt/main/localized_English_iw14.iwd",
+        "size": 1789942
+      },
+      {
+        "path": "maps/verruckt/web/shaders/shaders-wgsl.pack",
+        "size": 37344958
+      },
+      {
+        "path": "maps/verruckt/web/shaders/shaders.pack",
+        "size": 15943130
+      },
+      {
+        "path": "maps/verruckt/web/sound/sounds.pack",
+        "size": 84119508
+      },
+      {
+        "path": "maps/verruckt/zone/Common/code_post_gfx.ff",
+        "size": 6222445
+      },
+      {
+        "path": "maps/verruckt/zone/Common/common_zombie.ff",
+        "size": 79661361
+      },
+      {
+        "path": "maps/verruckt/zone/Common/common_zombie_patch.ff",
+        "size": 1119357
+      },
+      {
+        "path": "maps/verruckt/zone/Common/patch.ff",
+        "size": 4204010
+      },
+      {
+        "path": "maps/verruckt/zone/english/en_code_post_gfx.ff",
+        "size": 433667
+      },
+      {
+        "path": "maps/verruckt/zone/english/en_code_post_gfx_mp.ff",
+        "size": 523382
+      },
+      {
+        "path": "maps/verruckt/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 5499
+      },
+      {
+        "path": "maps/verruckt/zone/english/en_patch.ff",
+        "size": 25572
+      },
+      {
+        "path": "maps/verruckt/zone/english/en_patch_mp.ff",
+        "size": 22747
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_cod5_asylum.webp",
+        "size": 183822
+      }
+    ],
+    "zombie_cod5_sumpf": [
+      {
+        "path": "game/web/video/zombie_cod5_sumpf_load.webm",
+        "size": 3379480
+      },
+      {
+        "path": "game/zone/Common/zombie_cod5_sumpf.ff",
+        "size": 108813626
+      },
+      {
+        "path": "game/zone/Common/zombie_cod5_sumpf_patch.ff",
+        "size": 1063948
+      },
+      {
+        "path": "game/zone/english/en_zombie_cod5_sumpf.ff",
+        "size": 1148473
+      },
+      {
+        "path": "maps/shinonuma/main/iw_01.iwd",
+        "size": 19057586
+      },
+      {
+        "path": "maps/shinonuma/main/iw_02.iwd",
+        "size": 3699736
+      },
+      {
+        "path": "maps/shinonuma/main/iw_03.iwd",
+        "size": 2691202
+      },
+      {
+        "path": "maps/shinonuma/main/iw_04.iwd",
+        "size": 42319848
+      },
+      {
+        "path": "maps/shinonuma/main/iw_05.iwd",
+        "size": 9870002
+      },
+      {
+        "path": "maps/shinonuma/main/iw_06.iwd",
+        "size": 14861881
+      },
+      {
+        "path": "maps/shinonuma/main/iw_07.iwd",
+        "size": 8549809
+      },
+      {
+        "path": "maps/shinonuma/main/iw_08.iwd",
+        "size": 1670186
+      },
+      {
+        "path": "maps/shinonuma/main/iw_09.iwd",
+        "size": 5792326
+      },
+      {
+        "path": "maps/shinonuma/main/iw_10.iwd",
+        "size": 2337038
+      },
+      {
+        "path": "maps/shinonuma/main/iw_11.iwd",
+        "size": 12374808
+      },
+      {
+        "path": "maps/shinonuma/main/iw_12.iwd",
+        "size": 11035592
+      },
+      {
+        "path": "maps/shinonuma/main/iw_13.iwd",
+        "size": 2127906
+      },
+      {
+        "path": "maps/shinonuma/main/iw_14.iwd",
+        "size": 9810168
+      },
+      {
+        "path": "maps/shinonuma/main/iw_15.iwd",
+        "size": 403216
+      },
+      {
+        "path": "maps/shinonuma/main/iw_16.iwd",
+        "size": 1262842
+      },
+      {
+        "path": "maps/shinonuma/main/iw_17.iwd",
+        "size": 7697456
+      },
+      {
+        "path": "maps/shinonuma/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/shinonuma/main/iw_22.iwd",
+        "size": 9919594
+      },
+      {
+        "path": "maps/shinonuma/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/shinonuma/main/iw_36.iwd",
+        "size": 440370
+      },
+      {
+        "path": "maps/shinonuma/main/iw_38.iwd",
+        "size": 24221998
+      },
+      {
+        "path": "maps/shinonuma/main/iw_39.iwd",
+        "size": 175282
+      },
+      {
+        "path": "maps/shinonuma/main/iw_40.iwd",
+        "size": 11749216
+      },
+      {
+        "path": "maps/shinonuma/main/iw_41.iwd",
+        "size": 22332448
+      },
+      {
+        "path": "maps/shinonuma/main/localized_English_iw00.iwd",
+        "size": 1265088
+      },
+      {
+        "path": "maps/shinonuma/main/localized_English_iw01.iwd",
+        "size": 12190918
+      },
+      {
+        "path": "maps/shinonuma/main/localized_English_iw04.iwd",
+        "size": 9479912
+      },
+      {
+        "path": "maps/shinonuma/main/localized_English_iw05.iwd",
+        "size": 13994998
+      },
+      {
+        "path": "maps/shinonuma/main/localized_English_iw13.iwd",
+        "size": 34625564
+      },
+      {
+        "path": "maps/shinonuma/main/localized_English_iw14.iwd",
+        "size": 27346892
+      },
+      {
+        "path": "maps/shinonuma/web/shaders/shaders-wgsl.pack",
+        "size": 39722175
+      },
+      {
+        "path": "maps/shinonuma/web/shaders/shaders.pack",
+        "size": 16943123
+      },
+      {
+        "path": "maps/shinonuma/web/sound/sounds.pack",
+        "size": 87089747
+      },
+      {
+        "path": "maps/shinonuma/zone/Common/code_post_gfx.ff",
+        "size": 6222445
+      },
+      {
+        "path": "maps/shinonuma/zone/Common/common_zombie.ff",
+        "size": 79661361
+      },
+      {
+        "path": "maps/shinonuma/zone/Common/common_zombie_patch.ff",
+        "size": 1119357
+      },
+      {
+        "path": "maps/shinonuma/zone/Common/patch.ff",
+        "size": 4204010
+      },
+      {
+        "path": "maps/shinonuma/zone/english/en_code_post_gfx.ff",
+        "size": 433667
+      },
+      {
+        "path": "maps/shinonuma/zone/english/en_code_post_gfx_mp.ff",
+        "size": 523382
+      },
+      {
+        "path": "maps/shinonuma/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 5499
+      },
+      {
+        "path": "maps/shinonuma/zone/english/en_patch.ff",
+        "size": 25572
+      },
+      {
+        "path": "maps/shinonuma/zone/english/en_patch_mp.ff",
+        "size": 22747
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_cod5_sumpf.webp",
+        "size": 180356
+      }
+    ],
+    "zombie_cosmodrome": [
+      {
+        "path": "game/web/video/zombie_cosmodrome_load.webm",
+        "size": 3997592
+      },
+      {
+        "path": "game/zone/Common/zombie_cosmodrome.ff",
+        "size": 119991334
+      },
+      {
+        "path": "game/zone/Common/zombie_cosmodrome_patch.ff",
+        "size": 1136743
+      },
+      {
+        "path": "game/zone/english/en_zombie_cosmodrome.ff",
+        "size": 317540
+      },
+      {
+        "path": "maps/ascension/main/iw_01.iwd",
+        "size": 18139318
+      },
+      {
+        "path": "maps/ascension/main/iw_02.iwd",
+        "size": 1948878
+      },
+      {
+        "path": "maps/ascension/main/iw_03.iwd",
+        "size": 1466522
+      },
+      {
+        "path": "maps/ascension/main/iw_04.iwd",
+        "size": 44605476
+      },
+      {
+        "path": "maps/ascension/main/iw_05.iwd",
+        "size": 17999244
+      },
+      {
+        "path": "maps/ascension/main/iw_06.iwd",
+        "size": 16917847
+      },
+      {
+        "path": "maps/ascension/main/iw_07.iwd",
+        "size": 9076061
+      },
+      {
+        "path": "maps/ascension/main/iw_08.iwd",
+        "size": 3510302
+      },
+      {
+        "path": "maps/ascension/main/iw_09.iwd",
+        "size": 7601548
+      },
+      {
+        "path": "maps/ascension/main/iw_10.iwd",
+        "size": 9500712
+      },
+      {
+        "path": "maps/ascension/main/iw_11.iwd",
+        "size": 13738802
+      },
+      {
+        "path": "maps/ascension/main/iw_12.iwd",
+        "size": 12191154
+      },
+      {
+        "path": "maps/ascension/main/iw_13.iwd",
+        "size": 7070224
+      },
+      {
+        "path": "maps/ascension/main/iw_14.iwd",
+        "size": 10138754
+      },
+      {
+        "path": "maps/ascension/main/iw_15.iwd",
+        "size": 1954130
+      },
+      {
+        "path": "maps/ascension/main/iw_16.iwd",
+        "size": 9842856
+      },
+      {
+        "path": "maps/ascension/main/iw_17.iwd",
+        "size": 12125356
+      },
+      {
+        "path": "maps/ascension/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/ascension/main/iw_22.iwd",
+        "size": 16895258
+      },
+      {
+        "path": "maps/ascension/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/ascension/main/iw_29.iwd",
+        "size": 581304
+      },
+      {
+        "path": "maps/ascension/main/iw_30.iwd",
+        "size": 1030704
+      },
+      {
+        "path": "maps/ascension/main/iw_32.iwd",
+        "size": 974300
+      },
+      {
+        "path": "maps/ascension/main/iw_33.iwd",
+        "size": 394762
+      },
+      {
+        "path": "maps/ascension/main/iw_34.iwd",
+        "size": 87820
+      },
+      {
+        "path": "maps/ascension/main/iw_36.iwd",
+        "size": 7586047
+      },
+      {
+        "path": "maps/ascension/main/iw_37.iwd",
+        "size": 4166282
+      },
+      {
+        "path": "maps/ascension/main/iw_38.iwd",
+        "size": 109678
+      },
+      {
+        "path": "maps/ascension/main/localized_English_iw00.iwd",
+        "size": 652592
+      },
+      {
+        "path": "maps/ascension/main/localized_English_iw01.iwd",
+        "size": 9922348
+      },
+      {
+        "path": "maps/ascension/main/localized_English_iw04.iwd",
+        "size": 1367566
+      },
+      {
+        "path": "maps/ascension/main/localized_English_iw07.iwd",
+        "size": 68266
+      },
+      {
+        "path": "maps/ascension/main/localized_English_iw09.iwd",
+        "size": 1788780
+      },
+      {
+        "path": "maps/ascension/web/shaders/shaders-wgsl.pack",
+        "size": 53129715
+      },
+      {
+        "path": "maps/ascension/web/shaders/shaders.pack",
+        "size": 22500113
+      },
+      {
+        "path": "maps/ascension/web/sound/sounds.pack",
+        "size": 67584764
+      },
+      {
+        "path": "maps/ascension/zone/Common/code_post_gfx.ff",
+        "size": 6222445
+      },
+      {
+        "path": "maps/ascension/zone/Common/common_zombie.ff",
+        "size": 79661361
+      },
+      {
+        "path": "maps/ascension/zone/Common/common_zombie_patch.ff",
+        "size": 1119357
+      },
+      {
+        "path": "maps/ascension/zone/Common/patch.ff",
+        "size": 4204010
+      },
+      {
+        "path": "maps/ascension/zone/english/en_code_post_gfx.ff",
+        "size": 433667
+      },
+      {
+        "path": "maps/ascension/zone/english/en_code_post_gfx_mp.ff",
+        "size": 523382
+      },
+      {
+        "path": "maps/ascension/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 5499
+      },
+      {
+        "path": "maps/ascension/zone/english/en_patch.ff",
+        "size": 25572
+      },
+      {
+        "path": "maps/ascension/zone/english/en_patch_mp.ff",
+        "size": 22747
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_cosmodrome.webp",
+        "size": 225486
+      }
+    ],
+    "zombie_coast": [
+      {
+        "path": "game/web/video/zombie_coast_load.webm",
+        "size": 8317007
+      },
+      {
+        "path": "game/zone/Common/zombie_coast.ff",
+        "size": 107468401
+      },
+      {
+        "path": "game/zone/Common/zombie_coast_patch.ff",
+        "size": 821734
+      },
+      {
+        "path": "game/zone/english/en_zombie_coast.ff",
+        "size": 406185
+      },
+      {
+        "path": "maps/cotd/main/iw_01.iwd",
+        "size": 17472020
+      },
+      {
+        "path": "maps/cotd/main/iw_02.iwd",
+        "size": 1817332
+      },
+      {
+        "path": "maps/cotd/main/iw_03.iwd",
+        "size": 2737916
+      },
+      {
+        "path": "maps/cotd/main/iw_04.iwd",
+        "size": 43501664
+      },
+      {
+        "path": "maps/cotd/main/iw_05.iwd",
+        "size": 13334532
+      },
+      {
+        "path": "maps/cotd/main/iw_06.iwd",
+        "size": 19289751
+      },
+      {
+        "path": "maps/cotd/main/iw_07.iwd",
+        "size": 5906723
+      },
+      {
+        "path": "maps/cotd/main/iw_08.iwd",
+        "size": 2353248
+      },
+      {
+        "path": "maps/cotd/main/iw_09.iwd",
+        "size": 5792260
+      },
+      {
+        "path": "maps/cotd/main/iw_10.iwd",
+        "size": 5325176
+      },
+      {
+        "path": "maps/cotd/main/iw_11.iwd",
+        "size": 13154382
+      },
+      {
+        "path": "maps/cotd/main/iw_12.iwd",
+        "size": 11274756
+      },
+      {
+        "path": "maps/cotd/main/iw_13.iwd",
+        "size": 3824968
+      },
+      {
+        "path": "maps/cotd/main/iw_14.iwd",
+        "size": 9744870
+      },
+      {
+        "path": "maps/cotd/main/iw_15.iwd",
+        "size": 8956360
+      },
+      {
+        "path": "maps/cotd/main/iw_16.iwd",
+        "size": 687868
+      },
+      {
+        "path": "maps/cotd/main/iw_17.iwd",
+        "size": 6044088
+      },
+      {
+        "path": "maps/cotd/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/cotd/main/iw_22.iwd",
+        "size": 16895258
+      },
+      {
+        "path": "maps/cotd/main/iw_23.iwd",
+        "size": 11207342
+      },
+      {
+        "path": "maps/cotd/main/iw_29.iwd",
+        "size": 30655088
+      },
+      {
+        "path": "maps/cotd/main/iw_30.iwd",
+        "size": 11197214
+      },
+      {
+        "path": "maps/cotd/main/iw_32.iwd",
+        "size": 55439260
+      },
+      {
+        "path": "maps/cotd/main/iw_33.iwd",
+        "size": 153347
+      },
+      {
+        "path": "maps/cotd/main/iw_34.iwd",
+        "size": 241278
+      },
+      {
+        "path": "maps/cotd/main/iw_36.iwd",
+        "size": 2888811
+      },
+      {
+        "path": "maps/cotd/main/iw_37.iwd",
+        "size": 7739792
+      },
+      {
+        "path": "maps/cotd/main/iw_38.iwd",
+        "size": 110494
+      },
+      {
+        "path": "maps/cotd/main/localized_English_iw00.iwd",
+        "size": 652592
+      },
+      {
+        "path": "maps/cotd/main/localized_English_iw01.iwd",
+        "size": 9922348
+      },
+      {
+        "path": "maps/cotd/main/localized_English_iw04.iwd",
+        "size": 1202312
+      },
+      {
+        "path": "maps/cotd/main/localized_English_iw07.iwd",
+        "size": 139145144
+      },
+      {
+        "path": "maps/cotd/main/localized_English_iw09.iwd",
+        "size": 1788780
+      },
+      {
+        "path": "maps/cotd/web/shaders/shaders-wgsl.pack",
+        "size": 33775475
+      },
+      {
+        "path": "maps/cotd/web/shaders/shaders.pack",
+        "size": 14348514
+      },
+      {
+        "path": "maps/cotd/web/sound/sounds.pack",
+        "size": 67407953
+      },
+      {
+        "path": "maps/cotd/zone/Common/code_post_gfx.ff",
+        "size": 6222445
+      },
+      {
+        "path": "maps/cotd/zone/Common/common_zombie.ff",
+        "size": 79661361
+      },
+      {
+        "path": "maps/cotd/zone/Common/common_zombie_patch.ff",
+        "size": 1119357
+      },
+      {
+        "path": "maps/cotd/zone/Common/patch.ff",
+        "size": 4204010
+      },
+      {
+        "path": "maps/cotd/zone/english/en_code_post_gfx.ff",
+        "size": 433667
+      },
+      {
+        "path": "maps/cotd/zone/english/en_code_post_gfx_mp.ff",
+        "size": 523382
+      },
+      {
+        "path": "maps/cotd/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 5499
+      },
+      {
+        "path": "maps/cotd/zone/english/en_patch.ff",
+        "size": 25572
+      },
+      {
+        "path": "maps/cotd/zone/english/en_patch_mp.ff",
+        "size": 22747
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_coast.webp",
+        "size": 292808
+      }
+    ],
+    "zombie_temple": [
+      {
+        "path": "game/web/video/zombie_temple_load.webm",
+        "size": 4224555
+      },
+      {
+        "path": "game/zone/Common/zombie_temple.ff",
+        "size": 117429911
+      },
+      {
+        "path": "game/zone/Common/zombie_temple_patch.ff",
+        "size": 814832
+      },
+      {
+        "path": "game/zone/english/en_zombie_temple.ff",
+        "size": 831615
+      },
+      {
+        "path": "maps/shangrila/main/iw_01.iwd",
+        "size": 18347732
+      },
+      {
+        "path": "maps/shangrila/main/iw_02.iwd",
+        "size": 3831282
+      },
+      {
+        "path": "maps/shangrila/main/iw_03.iwd",
+        "size": 1488566
+      },
+      {
+        "path": "maps/shangrila/main/iw_04.iwd",
+        "size": 45976547
+      },
+      {
+        "path": "maps/shangrila/main/iw_05.iwd",
+        "size": 14696576
+      },
+      {
+        "path": "maps/shangrila/main/iw_06.iwd",
+        "size": 16878257
+      },
+      {
+        "path": "maps/shangrila/main/iw_07.iwd",
+        "size": 9250559
+      },
+      {
+        "path": "maps/shangrila/main/iw_08.iwd",
+        "size": 2612976
+      },
+      {
+        "path": "maps/shangrila/main/iw_09.iwd",
+        "size": 7523030
+      },
+      {
+        "path": "maps/shangrila/main/iw_10.iwd",
+        "size": 5078934
+      },
+      {
+        "path": "maps/shangrila/main/iw_11.iwd",
+        "size": 17652254
+      },
+      {
+        "path": "maps/shangrila/main/iw_12.iwd",
+        "size": 12304380
+      },
+      {
+        "path": "maps/shangrila/main/iw_13.iwd",
+        "size": 4133976
+      },
+      {
+        "path": "maps/shangrila/main/iw_14.iwd",
+        "size": 9679964
+      },
+      {
+        "path": "maps/shangrila/main/iw_15.iwd",
+        "size": 5415002
+      },
+      {
+        "path": "maps/shangrila/main/iw_16.iwd",
+        "size": 687868
+      },
+      {
+        "path": "maps/shangrila/main/iw_17.iwd",
+        "size": 6044088
+      },
+      {
+        "path": "maps/shangrila/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/shangrila/main/iw_22.iwd",
+        "size": 16895258
+      },
+      {
+        "path": "maps/shangrila/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/shangrila/main/iw_30.iwd",
+        "size": 87652
+      },
+      {
+        "path": "maps/shangrila/main/iw_33.iwd",
+        "size": 16998556
+      },
+      {
+        "path": "maps/shangrila/main/iw_34.iwd",
+        "size": 6530704
+      },
+      {
+        "path": "maps/shangrila/main/iw_36.iwd",
+        "size": 2664344
+      },
+      {
+        "path": "maps/shangrila/main/iw_37.iwd",
+        "size": 11496020
+      },
+      {
+        "path": "maps/shangrila/main/iw_38.iwd",
+        "size": 348752
+      },
+      {
+        "path": "maps/shangrila/main/localized_English_iw00.iwd",
+        "size": 1265088
+      },
+      {
+        "path": "maps/shangrila/main/localized_English_iw01.iwd",
+        "size": 9922348
+      },
+      {
+        "path": "maps/shangrila/main/localized_English_iw04.iwd",
+        "size": 1202312
+      },
+      {
+        "path": "maps/shangrila/main/localized_English_iw09.iwd",
+        "size": 1788780
+      },
+      {
+        "path": "maps/shangrila/main/localized_English_iw11.iwd",
+        "size": 34570
+      },
+      {
+        "path": "maps/shangrila/web/shaders/shaders-wgsl.pack",
+        "size": 43200760
+      },
+      {
+        "path": "maps/shangrila/web/shaders/shaders.pack",
+        "size": 18397510
+      },
+      {
+        "path": "maps/shangrila/web/sound/sounds.pack",
+        "size": 70390360
+      },
+      {
+        "path": "maps/shangrila/zone/Common/code_post_gfx.ff",
+        "size": 6222445
+      },
+      {
+        "path": "maps/shangrila/zone/Common/common_zombie.ff",
+        "size": 79661361
+      },
+      {
+        "path": "maps/shangrila/zone/Common/common_zombie_patch.ff",
+        "size": 1119357
+      },
+      {
+        "path": "maps/shangrila/zone/Common/patch.ff",
+        "size": 4204010
+      },
+      {
+        "path": "maps/shangrila/zone/english/en_code_post_gfx.ff",
+        "size": 433667
+      },
+      {
+        "path": "maps/shangrila/zone/english/en_code_post_gfx_mp.ff",
+        "size": 523382
+      },
+      {
+        "path": "maps/shangrila/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 5499
+      },
+      {
+        "path": "maps/shangrila/zone/english/en_patch.ff",
+        "size": 25572
+      },
+      {
+        "path": "maps/shangrila/zone/english/en_patch_mp.ff",
+        "size": 22747
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_temple.webp",
+        "size": 234030
+      }
+    ],
+    "zombie_moon": [
+      {
+        "path": "game/web/video/zombie_moon_load.webm",
+        "size": 5884804
+      },
+      {
+        "path": "game/zone/Common/zombie_moon.ff",
+        "size": 113690716
+      },
+      {
+        "path": "game/zone/Common/zombie_moon_patch.ff",
+        "size": 89446
+      },
+      {
+        "path": "game/zone/english/en_zombie_moon.ff",
+        "size": 1037587
+      },
+      {
+        "path": "maps/moon/main/iw_01.iwd",
+        "size": 16574604
+      },
+      {
+        "path": "maps/moon/main/iw_02.iwd",
+        "size": 2561398
+      },
+      {
+        "path": "maps/moon/main/iw_03.iwd",
+        "size": 2079066
+      },
+      {
+        "path": "maps/moon/main/iw_04.iwd",
+        "size": 45184318
+      },
+      {
+        "path": "maps/moon/main/iw_05.iwd",
+        "size": 13155704
+      },
+      {
+        "path": "maps/moon/main/iw_06.iwd",
+        "size": 16960381
+      },
+      {
+        "path": "maps/moon/main/iw_07.iwd",
+        "size": 9119817
+      },
+      {
+        "path": "maps/moon/main/iw_08.iwd",
+        "size": 2641606
+      },
+      {
+        "path": "maps/moon/main/iw_09.iwd",
+        "size": 6253406
+      },
+      {
+        "path": "maps/moon/main/iw_10.iwd",
+        "size": 5684502
+      },
+      {
+        "path": "maps/moon/main/iw_11.iwd",
+        "size": 13733982
+      },
+      {
+        "path": "maps/moon/main/iw_12.iwd",
+        "size": 10598092
+      },
+      {
+        "path": "maps/moon/main/iw_13.iwd",
+        "size": 4235726
+      },
+      {
+        "path": "maps/moon/main/iw_14.iwd",
+        "size": 10117246
+      },
+      {
+        "path": "maps/moon/main/iw_15.iwd",
+        "size": 403216
+      },
+      {
+        "path": "maps/moon/main/iw_16.iwd",
+        "size": 1098342
+      },
+      {
+        "path": "maps/moon/main/iw_17.iwd",
+        "size": 6044088
+      },
+      {
+        "path": "maps/moon/main/iw_19.iwd",
+        "size": 10731898
+      },
+      {
+        "path": "maps/moon/main/iw_22.iwd",
+        "size": 16895258
+      },
+      {
+        "path": "maps/moon/main/iw_23.iwd",
+        "size": 10870794
+      },
+      {
+        "path": "maps/moon/main/iw_30.iwd",
+        "size": 87652
+      },
+      {
+        "path": "maps/moon/main/iw_36.iwd",
+        "size": 34544809
+      },
+      {
+        "path": "maps/moon/main/iw_37.iwd",
+        "size": 101718840
+      },
+      {
+        "path": "maps/moon/main/iw_38.iwd",
+        "size": 109678
+      },
+      {
+        "path": "maps/moon/main/localized_English_iw00.iwd",
+        "size": 871712
+      },
+      {
+        "path": "maps/moon/main/localized_English_iw01.iwd",
+        "size": 9922348
+      },
+      {
+        "path": "maps/moon/main/localized_English_iw04.iwd",
+        "size": 1202312
+      },
+      {
+        "path": "maps/moon/main/localized_English_iw09.iwd",
+        "size": 168109532
+      },
+      {
+        "path": "maps/moon/main/localized_English_iw11.iwd",
+        "size": 68574460
+      },
+      {
+        "path": "maps/moon/web/shaders/shaders-wgsl.pack",
+        "size": 39941679
+      },
+      {
+        "path": "maps/moon/web/shaders/shaders.pack",
+        "size": 17067593
+      },
+      {
+        "path": "maps/moon/web/sound/sounds.pack",
+        "size": 65421181
+      },
+      {
+        "path": "maps/moon/zone/Common/code_post_gfx.ff",
+        "size": 6222445
+      },
+      {
+        "path": "maps/moon/zone/Common/common_zombie.ff",
+        "size": 79661361
+      },
+      {
+        "path": "maps/moon/zone/Common/common_zombie_patch.ff",
+        "size": 1119357
+      },
+      {
+        "path": "maps/moon/zone/Common/patch.ff",
+        "size": 4204010
+      },
+      {
+        "path": "maps/moon/zone/english/en_code_post_gfx.ff",
+        "size": 433667
+      },
+      {
+        "path": "maps/moon/zone/english/en_code_post_gfx_mp.ff",
+        "size": 523382
+      },
+      {
+        "path": "maps/moon/zone/english/en_code_pre_gfx_mp.ff",
+        "size": 5499
+      },
+      {
+        "path": "maps/moon/zone/english/en_patch.ff",
+        "size": 25572
+      },
+      {
+        "path": "maps/moon/zone/english/en_patch_mp.ff",
+        "size": 22747
+      },
+      {
+        "path": "vel.gg/bsz/art/loadscreen_zombie_moon.webp",
+        "size": 230436
+      }
+    ]
+  }
+}

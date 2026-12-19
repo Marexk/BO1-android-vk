@@ -1,0 +1,68 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 22,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "android-armv7a-base",
+      "hidden": true,
+      "generator": "Ninja",
+      "toolchainFile": "$env{ANDROID_NDK_HOME}/build/cmake/android.toolchain.cmake",
+      "cacheVariables": {
+        "ANDROID_ABI": "armeabi-v7a",
+        "ANDROID_PLATFORM": "android-29",
+        "ANDROID_STL": "c++_shared",
+        "ANDROID_ARM_NEON": "ON",
+        "BO1_TARGET_VULKAN_API": "1.1"
+      }
+    },
+    {
+      "name": "android-armv7a-debug",
+      "displayName": "Android armeabi-v7a (32-bit, Vulkan 1.1, Debug)",
+      "inherits": "android-armv7a-base",
+      "binaryDir": "${sourceDir}/build/android-armv7a-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "BO1_ENABLE_VK_VALIDATION": "ON",
+        "BO1_BUILD_ENGINE_CORE": "OFF"
+      }
+    },
+    {
+      "name": "android-armv7a-release",
+      "displayName": "Android armeabi-v7a (32-bit, Vulkan 1.1, Release)",
+      "inherits": "android-armv7a-base",
+      "binaryDir": "${sourceDir}/build/release-armv7",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "BO1_ENABLE_VK_VALIDATION": "OFF",
+        "BO1_BUILD_ENGINE_CORE": "OFF"
+      }
+    },
+    {
+      "name": "android-armv7a-engine-port",
+      "displayName": "Android armeabi-v7a + BO1 Engine Core (port progresivo)",
+      "inherits": "android-armv7a-debug",
+      "binaryDir": "${sourceDir}/build/android-armv7a-engine-port",
+      "cacheVariables": {
+        "BO1_BUILD_ENGINE_CORE": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "android-armv7a-debug",
+      "configurePreset": "android-armv7a-debug"
+    },
+    {
+      "name": "android-armv7a-release",
+      "configurePreset": "android-armv7a-release"
+    },
+    {
+      "name": "android-armv7a-engine-port",
+      "configurePreset": "android-armv7a-engine-port"
+    }
+  ]
+}

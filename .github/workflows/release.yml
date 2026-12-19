@@ -1,0 +1,99 @@
+name: Android Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: port
+          persist-credentials: false
+
+      - name: Fetch MisaDev4 engine sources
+        uses: actions/checkout@v4
+        with:
+          repository: MisaDev4/bo1-zombies-decompiled
+          ref: 102f6992be332610aff587e681e3180b15f395bb
+          sparse-checkout: |
+            src
+            tl
+            DemonWare
+          path: engine-src
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: android-actions/setup-android@v3
+      - name: Install SDK and NDK
+        shell: pwsh
+        run: |
+          sdkmanager "platforms;android-35" "build-tools;35.0.0" "ndk;30.0.16248370"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          "ANDROID_NDK_HOME=$env:ANDROID_HOME\ndk\30.0.16248370" >> $env:GITHUB_ENV
+          cmake --version
+          if (!(Get-Command ninja -ErrorAction SilentlyContinue)) {
+            choco install ninja -y --no-progress
+          }
+          ninja --version
+
+      - name: Build and verify ARMv7 APK
+        working-directory: port
+        shell: pwsh
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if (!$env:KEYSTORE_BASE64) { throw "Missing KEYSTORE_BASE64. See README.md." }
+          $env:RELEASE_KEYSTORE = Join-Path $env:RUNNER_TEMP "release.jks"
+          try {
+            [IO.File]::WriteAllBytes($env:RELEASE_KEYSTORE, [Convert]::FromBase64String($env:KEYSTORE_BASE64))
+            Remove-Item Env:KEYSTORE_BASE64
+            ./scripts/build-apk.ps1 -Release -EngineDir "$env:GITHUB_WORKSPACE\engine-src" -VersionCode (2 + [int]$env:GITHUB_RUN_NUMBER)
+          } finally {
+            Remove-Item -LiteralPath $env:RELEASE_KEYSTORE -Force -ErrorAction SilentlyContinue
+          }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bo1-android-vk-armeabi-v7a
+          path: port/build/apk-release/bo1-android-vk-armeabi-v7a.apk
+          if-no-files-found: error
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: apk
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: bo1-android-vk-armeabi-v7a
+      - name: Publish APK and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          apk=bo1-android-vk-armeabi-v7a.apk
+          sha256sum "$apk" > "$apk.sha256"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$apk" "$apk.sha256" --clobber
+          else
+            gh release create "$TAG" "$apk" "$apk.sha256" --verify-tag --title "$TAG" --generate-notes
+          fi

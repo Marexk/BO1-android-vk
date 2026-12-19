@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Call of Duty: Black Ops — Zombies (Android Vulkan 1.1)</title>
+<style>
+  :root {
+    --red: #b81d1d;
+    --red-bright: #e02a2a;
+    --amber: #f0a830;
+    --panel: rgba(8, 10, 12, 0.78);
+    --row: rgba(0, 0, 0, 0.68);
+    --row-hover: rgba(65, 65, 65, 0.78);
+    --border: rgba(255, 255, 255, 0.14);
+    --font: "Roboto Condensed", "Arial Narrow", "Bahnschrift", sans-serif;
+  }
+  * { box-sizing: border-box; user-select: none; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+    background: #07080a;
+    color: #fff;
+    font-family: var(--font);
+  }
+  .bg-layer {
+    position: fixed; inset: 0; z-index: 0;
+    background:
+      radial-gradient(circle at 72% 35%, rgba(160, 22, 18, 0.24), transparent 55%),
+      linear-gradient(95deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.52) 48%, rgba(0,0,0,0.72) 100%),
+      url("file:///storage/emulated/0/BO1/data/vel.gg/bsz/art/menu-keyart.webp") center / cover no-repeat;
+    filter: contrast(1.06);
+  }
+  .scanlines {
+    position: fixed; inset: 0; z-index: 1; pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(255,255,255,0.018) 0 1px, transparent 1px 3px);
+  }
+  .shell {
+    position: relative; z-index: 2;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    height: 100vh; width: 100vw;
+    padding: 16px 28px 12px 28px;
+    gap: 12px;
+  }
+
+  /* Header */
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+  }
+  .brand { display: flex; align-items: baseline; gap: 12px; }
+  .brand h1 {
+    margin: 0; font-size: 24px; letter-spacing: 0.12em; text-transform: uppercase;
+    font-weight: 800; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,0.9);
+  }
+  .brand h1 span { color: var(--red-bright); }
+  .brand .sub {
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--amber); opacity: 0.92;
+  }
+  .pills { display: flex; gap: 8px; align-items: center; }
+  .pill {
+    font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 4px 10px; background: rgba(0,0,0,0.65); border: 1px solid var(--border);
+    color: #d6dde6;
+  }
+  .pill.vk { border-color: rgba(240,168,48,0.55); color: #ffd480; }
+  .pill.ok { border-color: rgba(80,210,120,0.55); color: #8af0a8; }
+
+  /* Main 2-column stage */
+  .stage {
+    display: grid;
+    grid-template-columns: minmax(250px, 340px) 1fr;
+    gap: 24px;
+    min-height: 0;
+  }
+
+  /* Left column: Mode + Map List */
+  .left-col {
+    display: flex; flex-direction: column; min-height: 0; gap: 8px;
+  }
+  .section-label {
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: #b7c0ca; padding-left: 4px;
+  }
+  .mode-row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4px;
+  }
+  .mode-btn {
+    border: 1px solid var(--border); background: var(--row); color: #cfd6de;
+    padding: 7px 10px; font: 700 13px var(--font); letter-spacing: 0.1em;
+    text-transform: uppercase; cursor: pointer; text-align: center;
+  }
+  .mode-btn.active {
+    background: #fff; color: #000; border-color: #fff;
+  }
+  .mode-btn.disabled {
+    opacity: 0.55;
+  }
+  .map-list {
+    flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 3px;
+    padding-right: 4px;
+  }
+  .map-list::-webkit-scrollbar { width: 4px; }
+  .map-list::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.28); }
+  .map-row {
+    display: flex; align-items: center; justify-content: space-between;
+    width: 100%; border: 0; background: var(--row); color: #f2f4f7;
+    padding: 9px 12px 9px 16px; cursor: pointer; text-align: left;
+    font: 700 16px/1.1 var(--font); letter-spacing: 0.08em; text-transform: uppercase;
+    border-left: 3px solid transparent;
+    transition: background 0.1s ease;
+  }
+  .map-row:active, .map-row:hover { background: var(--row-hover); }
+  .map-row.selected {
+    background: #ffffff; color: #050505; border-left-color: var(--red-bright);
+  }
+  .map-row .meta {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.05em; opacity: 0.72;
+  }
+  .map-row.missing { opacity: 0.42; }
+
+  /* Right column: Briefing card */
+  .right-col {
+    display: flex; flex-direction: column; min-height: 0;
+    background: var(--panel); border: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .preview-art {
+    position: relative; flex: 1; min-height: 120px;
+    background: #101318 center / cover no-repeat;
+    border-bottom: 1px solid var(--border);
+  }
+  .preview-art::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.82) 100%);
+  }
+  .preview-overlay {
+    position: absolute; left: 18px; right: 18px; bottom: 12px; z-index: 2;
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 12px;
+  }
+  .preview-title {
+    margin: 0; font-size: 28px; font-weight: 800; letter-spacing: 0.1em;
+    text-transform: uppercase; text-shadow: 0 2px 10px #000;
+  }
+  .preview-zone {
+    font-size: 12px; color: #c7d0da; letter-spacing: 0.08em; font-family: monospace;
+  }
+  .briefing-body {
+    padding: 12px 18px 14px 18px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .briefing-text {
+    font-size: 13px; line-height: 1.35; color: #d3dbe4; max-width: 62%;
+  }
+  .briefing-text .tech {
+    margin-top: 4px; font-size: 11px; color: #9aa7b6; letter-spacing: 0.04em;
+  }
+  .launch-btn {
+    flex: none; min-width: 205px;
+    border: 1px solid rgba(255,120,120,0.45);
+    background: linear-gradient(180deg, var(--red-bright), #8b1212);
+    color: #fff; padding: 13px 22px;
+    font: 800 17px var(--font); letter-spacing: 0.12em; text-transform: uppercase;
+    cursor: pointer; box-shadow: 0 4px 18px rgba(184, 29, 29, 0.45);
+  }
+  .launch-btn:active { transform: scale(0.98); filter: brightness(1.1); }
+  .launch-btn:disabled { background: #333; border-color: #444; color: #888; box-shadow: none; }
+
+  /* Footer */
+  .footer {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 11px; color: #96a2b0; letter-spacing: 0.06em;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 6px;
+  }
+
+  /* Loading overlay */
+  #loading {
+    position: fixed; inset: 0; z-index: 99;
+    display: none; flex-direction: column; align-items: center; justify-content: center;
+    background: rgba(4, 5, 7, 0.92);
+    gap: 12px; text-align: center;
+  }
+  #loading.show { display: flex; }
+  .spinner {
+    width: 42px; height: 42px; border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.16); border-top-color: var(--red-bright);
+    animation: spin 0.75s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  #loading-title { font-size: 22px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+  #loading-sub { font-size: 13px; color: #b8c2cc; }
+</style>
+</head>
+<body>
+  <div class="bg-layer"></div>
+  <div class="scanlines"></div>
+
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <h1>BLACK OPS <span>ZOMBIES</span></h1>
+        <span class="sub">Android Native · Vulkan 1.1 · 32-bit</span>
+      </div>
+      <div class="pills">
+        <span class="pill vk" id="gpu-pill">Vulkan 1.1</span>
+        <span class="pill ok" id="assets-pill">Cargando datos...</span>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section class="left-col">
+        <div class="section-label">Modo de juego</div>
+        <div class="mode-row">
+          <button class="mode-btn active" id="mode-solo" onclick="selectMode('solo')">Solo</button>
+          <button class="mode-btn disabled" id="mode-coop" onclick="selectMode('coop')">Co-op Relay</button>
+        </div>
+        <div class="section-label" style="margin-top:4px;">Seleccionar mapa (10)</div>
+        <div class="map-list" id="map-list"></div>
+      </section>
+
+      <section class="right-col">
+        <div class="preview-art" id="preview-art">
+          <div class="preview-overlay">
+            <div>
+              <h2 class="preview-title" id="preview-title">KINO DER TOTEN</h2>
+              <div class="preview-zone" id="preview-zone">zombie_theater.ff</div>
+            </div>
+            <div class="pill ok" id="preview-size">-- MB</div>
+          </div>
+        </div>
+        <div class="briefing-body">
+          <div class="briefing-text">
+            <div id="preview-desc">Selecciona un mapa de BO1 Zombies para cargar su FastFile real y explorarlo en 3D nativo con Vulkan 1.1.</div>
+            <div class="tech" id="preview-tech">Controles 3D: pulgar izquierdo = mover · pulgar derecho = cámara · botones = subir/bajar</div>
+          </div>
+          <button class="launch-btn" id="launch-btn" onclick="launchSelected()">INICIAR MAPA</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span id="status-line">Motor BO1 database/ (db_load.cpp) listo · /storage/emulated/0/BO1/data</span>
+      <span>Inspirado en bo1-zombies-coop · Render nativo sin WebAssembly</span>
+    </footer>
+  </div>
+
+  <div id="loading">
+    <div class="spinner"></div>
+    <div id="loading-title">CARGANDO MAPA...</div>
+    <div id="loading-sub">Deserializando FastFile con db_load.cpp y subiendo BSP a Vulkan 1.1</div>
+  </div>
+
+<script>
+  const MAP_DESC = {
+    zombie_theater: "Cine abandonado de Berlín (1963). Incluye vestíbulo, escenario, callejón y sala de teletransporte.",
+    zombie_pentagon: "El Pentágono bajo ataque. Oficinas, sala de guerra, ascensores y laboratorios subterráneos.",
+    zombie_cod5_factory: "Der Riese — Complejo de investigación del Grupo 935 con tres teletransportadores.",
+    zombie_cod5_prototype: "Nacht der Untoten — El búnker original donde comenzó Zombies.",
+    zombie_cod5_asylum: "Verrückt — Sanatorio Wittenau dividido en dos alas conectadas por electricidad.",
+    zombie_cod5_sumpf: "Shi No Numa — Pantano japonés rodeado de cabañas y la Flogger.",
+    zombie_cosmodrome: "Ascension — Cosmódromo soviético con cohete lunar y módulos lunares.",
+    zombie_coast: "Call of the Dead — Faro helado y barco encallado en Siberia.",
+    zombie_temple: "Shangri-La — Templo selvático antiguo con túneles, mina y cascada.",
+    zombie_moon: "Moon — Área 51 y Base Griffin en la superficie lunar con baja gravedad."
+  };
+
+  let maps = [];
+  let selectedZone = "zombie_theater";
+  let mode = "solo";
+
+  function selectMode(m) {
+    mode = m;
+    document.getElementById("mode-solo").classList.toggle("active", m === "solo");
+    document.getElementById("mode-coop").classList.toggle("active", m === "coop");
+    if (m === "coop") {
+      document.getElementById("status-line").textContent =
+        "Co-op Relay (bo1-zombies-coop): la capa de red WebSocket se conectará al terminar el servidor Zombies. Por ahora arranca en Solo 3D.";
+    } else {
+      document.getElementById("status-line").textContent =
+        "Motor BO1 database/ (db_load.cpp) listo · /storage/emulated/0/BO1/data";
+    }
+  }
+
+  function renderList() {
+    const list = document.getElementById("map-list");
+    list.innerHTML = "";
+    let foundCount = 0;
+    for (const m of maps) {
+      if (m.exists) foundCount++;
+      const btn = document.createElement("button");
+      btn.className = "map-row" + (m.zone === selectedZone ? " selected" : "") + (m.exists ? "" : " missing");
+      btn.innerHTML = `<span>${m.name}</span><span class="meta">${m.exists ? m.sizeMB + " MB" : "DESCARGAR"}</span>`;
+      btn.onclick = () => selectMap(m.zone);
+      list.appendChild(btn);
+    }
+    document.getElementById("assets-pill").textContent = `${foundCount}/${maps.length} mapas .ff`;
+  }
+
+  function selectMap(zone) {
+    selectedZone = zone;
+    renderList();
+    const m = maps.find(x => x.zone === zone) || maps[0];
+    if (!m) return;
+    document.getElementById("preview-title").textContent = m.name;
+    document.getElementById("preview-zone").textContent = `${m.zone}.ff · ${m.slug}`;
+    document.getElementById("preview-size").textContent = m.exists ? `${m.sizeMB} MB · LISTO` : "DESCARGA DINÁMICA (DROPBOX)";
+    document.getElementById("preview-desc").textContent = MAP_DESC[m.zone] || "";
+    const artUrl = `file:///storage/emulated/0/BO1/data/vel.gg/bsz/art/loadscreen_${m.zone}.webp`;
+    document.getElementById("preview-art").style.backgroundImage = `url("${artUrl}")`;
+    const launchBtn = document.getElementById("launch-btn");
+    launchBtn.disabled = false;
+    launchBtn.textContent = m.exists ? "INICIAR MAPA" : "DESCARGAR Y JUGAR";
+  }
+
+  function launchSelected() {
+    const m = maps.find(x => x.zone === selectedZone);
+    if (!m) return;
+    document.getElementById("loading-title").textContent = `CARGANDO ${m.name.toUpperCase()}...`;
+    document.getElementById("loading-sub").textContent = `Deserializando ${m.zone}.ff con db_load.cpp y subiendo BSP a Vulkan 1.1`;
+    document.getElementById("loading").classList.add("show");
+    if (window.Bo1Bridge) {
+      window.Bo1Bridge.launchMap(m.zone, m.slug, m.name);
+    }
+  }
+
+  window.onMapLoadFinished = function(ok, msg) {
+    document.getElementById("loading").classList.remove("show");
+    if (!ok) {
+      document.getElementById("status-line").textContent = "Error al cargar mapa: " + msg;
+    }
+  };
+
+  window.onGpuReady = function(gpuText) {
+    document.getElementById("gpu-pill").textContent = gpuText;
+  };
+
+  function boot() {
+    if (window.Bo1Bridge) {
+      try {
+        maps = JSON.parse(window.Bo1Bridge.getMapsJson());
+        const gpu = window.Bo1Bridge.getGpuInfo();
+        if (gpu) document.getElementById("gpu-pill").textContent = gpu;
+      } catch (e) {
+        document.getElementById("status-line").textContent = "Error leyendo mapas: " + e;
+      }
+    }
+    if (!maps.length) {
+      maps = [{ zone: "zombie_theater", slug: "kino", name: "Kino der Toten", exists: false, sizeMB: "0" }];
+    }
+    const firstValid = maps.find(m => m.zone === "zombie_theater" && m.exists) || maps.find(m => m.exists) || maps[0];
+    selectedZone = firstValid.zone;
+    selectMap(selectedZone);
+  }
+
+  boot();
+</script>
+</body>
+</html>

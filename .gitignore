@@ -28,6 +28,7 @@
 .env*
 *.keystore
 *.jks
+/android/bo1-release.jks
 *.p12
 *.pem
 *.key

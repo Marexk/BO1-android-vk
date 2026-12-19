@@ -453,6 +453,11 @@ foreach(source IN LISTS gsc_files)
     # The original reader ignores zlib failures. Reject partial output before parsing it.
     if(name STREQUAL "cscr_parser.cpp")
         file(READ "${source}" code)
+        # FastFile script headers are byte-aligned. Typed loads can become ARMv7 LDRD.
+        string(REPLACE "len = *(unsigned int *)rawfile->buffer;"
+                       "unsigned int sizes[2]; __builtin_memcpy(sizes, rawfile->buffer, sizeof sizes); len = sizes[0];" code "${code}")
+        string(REPLACE "inlen = *((unsigned int *)rawfile->buffer + 1);"
+                       "inlen = sizes[1];" code "${code}")
         set(inflate_call "uncompress((unsigned __int8 *)sourceBuf, &outlen, (unsigned __int8 *)rawfile->buffer + 8, inlen);")
         string(FIND "${code}" "${inflate_call}" call_offset)
         if(call_offset EQUAL -1)
